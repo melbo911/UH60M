@@ -14216,7 +14216,7 @@ P acf/_APU_ff_kgh 10
 P acf/_APU_fuel_src 0
 P acf/_APU_spooldn_time 6
 P acf/_APU_spoolup_time 6
-P acf/_AP_overspeed_prot 1
+P acf/_AP_overspeed_prot 0
 P acf/_AShi_alpha_k 0
 P acf/_AShi_alpha_sec 0
 P acf/_AShi_beta_k 0.02
@@ -14332,7 +14332,7 @@ P acf/_SFC_Ng_80_hi_turbo 8.955195e-08
 P acf/_SFC_Ng_80_lo_turbo 9.783129e-08
 P acf/_SFC_Ng_95_hi_turbo 1.6068662e-07
 P acf/_SFC_Ng_95_lo_turbo 1.3635552e-07
-P acf/_SFC_ROC 0.000282646
+P acf/_SFC_ROC inf
 P acf/_SFC_alt_hi_PRP 3048
 P acf/_SFC_alt_hi_turbo 3048
 P acf/_SFC_alt_lo_PRP 0
@@ -16728,11 +16728,11 @@ P acf/_esys_bus_bit_add/rel_xpndr 1
 P acf/_esys_bus_bit_add/rel_yaw_damp 0
 P acf/_exhaust_hp_to_lb 0
 P acf/_exhaust_rat 0.1
-P acf/_face_jet 0
+P acf/_face_jet 0.0009290304
 P acf/_face_rocket 0
 P acf/_fadec_EQ_mixture 0
 P acf/_fadec_EQ_rpm_limit 0
-P acf/_fadec_parameter -1
+P acf/_fadec_parameter 0
 P acf/_fadec_prevents_overboost 0
 P acf/_fadec_prevents_temp_EGT 0
 P acf/_fadec_prevents_temp_ITT 1
@@ -16926,7 +16926,7 @@ P acf/_fuel_2/1 0
 P acf/_fuel_2/2 0
 P acf/_fuel_2/count 3
 P acf/_fuel_intro_time_jet 1
-P acf/_fuel_intro_time_prop 30
+P acf/_fuel_intro_time_prop 20
 P acf/_fuel_sel_cmnd_valid_pos_lft/0 0
 P acf/_fuel_sel_cmnd_valid_pos_lft/1 1
 P acf/_fuel_sel_cmnd_valid_pos_lft/2 2
@@ -17165,13 +17165,13 @@ P acf/_hyd_rat_pump_0123 0
 P acf/_hyd_slats 0
 P acf/_hyd_thrust_rev_L 0
 P acf/_hyd_thrust_rev_R 0
-P acf/_idle_rat/0 0.8
-P acf/_idle_rat/1 0.8
+P acf/_idle_rat/0 0.5
+P acf/_idle_rat/1 0.5
 P acf/_idle_rat/count 2
 P acf/_incidence_with_flaps 0
 P acf/_inlet_compression_efficiency 0.85
-P acf/_inlet_max_KEAS 9999.9
-P acf/_inlet_max_temp_C 999.9
+P acf/_inlet_max_KEAS 9999
+P acf/_inlet_max_temp_C 999
 P acf/_integrated_approach_navigation 0
 P acf/_inverted_fuel_oil_EQ 0
 P acf/_inverter_for_elec_gyros 1
@@ -17218,7 +17218,7 @@ P acf/_jett_xyz/count 3
 P acf/_load_alt_presel_on_alt_hit 1
 P acf/_load_presel_on_asi_hit 0
 P acf/_load_presel_on_vvi_hit 0
-P acf/_lock_n1 20
+P acf/_lock_n1 30
 P acf/_lock_n2 0
 P acf/_lock_with_elev_EQ 0
 P acf/_m_empty 5674.897
@@ -17264,14 +17264,14 @@ P acf/_max_inverter 150
 P acf/_max_mach_eff 0.85
 P acf/_max_oilT 100
 P acf/_max_press_diff 0
-P acf/_max_start_ITT 1139.28
+P acf/_max_start_ITT 940
 P acf/_max_stator 100
 P acf/_max_vac 8
 P acf/_max_xmsn_P 90
 P acf/_max_xmsn_T 90
-P acf/_min_N1_turboprop_governor 0
+P acf/_min_N1_turboprop_governor 20
 P acf/_min_N2_jet_governor 0
-P acf/_min_n1 40
+P acf/_min_n1 30
 P acf/_min_n2_EGT 0
 P acf/_min_n2_ITT 0
 P acf/_min_rwy_len 0
@@ -17634,7 +17634,7 @@ P acf/_spoi2_with_flit_sbrk 0
 P acf/_spoi2_with_grnd_pitch 0
 P acf/_spoi2_with_grnd_sbrk 0
 P acf/_spool_time_compressor_jet 0.01
-P acf/_spool_time_compressor_prop 2.5
+P acf/_spool_time_compressor_prop 1
 P acf/_spot1_3d_rgb/0 0
 P acf/_spot1_3d_rgb/1 0
 P acf/_spot1_3d_rgb/2 0
@@ -17691,13 +17691,13 @@ P acf/_stall_warn_is_variable 0
 P acf/_start_on_water 0
 P acf/_starter_Ng_jet_cut 50
 P acf/_starter_engages_fuel 0
-P acf/_starter_engages_igniter_arm 1
+P acf/_starter_engages_igniter_arm 0
 P acf/_starter_engages_igniter_on 0
 P acf/_starter_engages_ignition 0
 P acf/_starter_is_air_driven 1
-P acf/_starter_max_rpm_rat 0.6
+P acf/_starter_max_rpm_rat 0.3
 P acf/_starter_requires_mode_sel 0
-P acf/_starter_torque_rat 0.05
+P acf/_starter_torque_rat 0.08
 P acf/_steerdeg_castor 0
 P acf/_ster_hi_speed_use 40
 P acf/_stickshaker 0
@@ -17943,7 +17943,7 @@ P acf/_tat_probes/count 3
 P acf/_the_eqlbm -0.9296531
 P acf/_thro_non_vect_props_at_sin_vect 0
 P acf/_thro_x_ctr 0
-P acf/_throt_max_fwd_emr 1.32
+P acf/_throt_max_fwd_emr 1.1
 P acf/_throt_max_fwd_nrm 1
 P acf/_throt_max_rev 0
 P acf/_throt_time_jet 0.01
@@ -17985,7 +17985,7 @@ P acf/_vect_min_nace 0
 P acf/_vect_power_aft 1
 P acf/_vect_power_for 1
 P acf/_vect_rate 15
-P acf/_version 1.0.d2 XP12.5
+P acf/_version 1.0.d3 XP12.5
 P acf/_vnav_descend_auto_arm 0
 P acf/_vor_mode_has_dead_reckon 0
 P acf/_vvi_but_adjusts_pitch 0
