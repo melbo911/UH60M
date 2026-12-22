@@ -1,5 +1,7 @@
 .version:7
-CHANGELOG:22413
+objects/cockpit.obj:3099359
+objects/controls.obj:7816015
+objects/interior.obj:4099967
 objects/particles/UH60M_particles.pss:62930
 plugins/UH60M/64/libcrypto-3-x64.dll:6879232
 plugins/UH60M/64/libssl-3-x64.dll:1346560
@@ -37,15 +39,15 @@ plugins/UH60M/data/init/readme.txt:47
 plugins/UH60M/data/modules/Custom Module/CDU1.secured:110870
 plugins/UH60M/data/modules/Custom Module/CDU2.secured:110870
 plugins/UH60M/data/modules/Custom Module/FDCP.secured:29180
-plugins/UH60M/data/modules/Custom Module/MFD.secured:168882
+plugins/UH60M/data/modules/Custom Module/MFD.secured:169038
 plugins/UH60M/data/modules/Custom Module/airfuel.secured:10311
-plugins/UH60M/data/modules/Custom Module/anims.secured:28789
-plugins/UH60M/data/modules/Custom Module/configs.secured:21936
+plugins/UH60M/data/modules/Custom Module/anims.secured:28875
+plugins/UH60M/data/modules/Custom Module/configs.secured:22036
 plugins/UH60M/data/modules/Custom Module/controls.secured:26544
 plugins/UH60M/data/modules/Custom Module/dtc_config_sender.secured:2595
 plugins/UH60M/data/modules/Custom Module/dtc_receiver.secured:3978
-plugins/UH60M/data/modules/Custom Module/engines.secured:15641
-plugins/UH60M/data/modules/Custom Module/events.secured:19463
+plugins/UH60M/data/modules/Custom Module/engines.secured:15691
+plugins/UH60M/data/modules/Custom Module/events.secured:20832
 plugins/UH60M/data/modules/Custom Module/failures.secured:2986
 plugins/UH60M/data/modules/Custom Module/formation.secured:3582
 plugins/UH60M/data/modules/Custom Module/icam.secured:14011
@@ -59,10 +61,10 @@ plugins/UH60M/data/modules/Custom Module/patch.secured:7985
 plugins/UH60M/data/modules/Custom Module/perf.secured:2923
 plugins/UH60M/data/modules/Custom Module/rotors.secured:6555
 plugins/UH60M/data/modules/Custom Module/slingops.secured:9060
-plugins/UH60M/data/modules/Custom Module/sys.secured:40956
+plugins/UH60M/data/modules/Custom Module/sys.secured:41749
 plugins/UH60M/data/modules/Custom Module/vibration.secured:2124
 plugins/UH60M/data/modules/Custom Module/winch.secured:5190
-plugins/UH60M/data/modules/main.secured:101793
+plugins/UH60M/data/modules/main.secured:102278
 plugins/UH60M/data/output/readme.txt:57
 plugins/UH60M/liblinux/libc++.so.1.0:787328
 plugins/UH60M/liblinux/libc++.so.1:787328
@@ -72,5 +74,5 @@ plugins/UH60M/liblinux/libc++abi.so.1:194968
 plugins/UH60M/liblinux/libc++abi.so:194968
 plugins/UH60M/liblinux/readme.txt:43
 plugins/UH60M/version.txt:182
-uh60m.acf:546122
-uh60m_AI.acf:546113
+uh60m.acf:546132
+uh60m_AI.acf:546123

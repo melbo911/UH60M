@@ -1,5 +1,9 @@
 .version
 CHANGELOG
+objects/cockpit.obj
+objects/controls.obj
+objects/interior.obj
+objects/interior2.obj
 objects/particles/UH60M_particles.pss
 plugins/UH60M/64/libcrypto-3-x64.dll
 plugins/UH60M/64/libssl-3-x64.dll

@@ -15141,7 +15141,7 @@ P acf/_beta_single_gate_EQ 0
 P acf/_bleed_draw_dice_engn 55
 P acf/_bleed_draw_dice_wing 20
 P acf/_bleed_draw_pressurization 10
-P acf/_bleed_draw_starter 65
+P acf/_bleed_draw_starter 5
 P acf/_bleed_n2_min_deice_wing 80
 P acf/_blown_flap_cl_inc 0
 P acf/_blown_flap_min_engag 0
@@ -15386,7 +15386,7 @@ P acf/_click_step_otto_alt 10
 P acf/_click_step_otto_alt_hold 10
 P acf/_click_step_otto_vvi 100
 P acf/_click_step_radio_alt 10
-P acf/_clutch_cycle_time 30
+P acf/_clutch_cycle_time 0
 P acf/_cockpit_planned_vanish_y/0 555
 P acf/_cockpit_planned_vanish_y/1 555
 P acf/_cockpit_planned_vanish_y/2 555
@@ -15409,7 +15409,7 @@ P acf/_correlator_interp/1 0
 P acf/_correlator_interp/2 0
 P acf/_correlator_interp/3 0
 P acf/_correlator_interp/count 4
-P acf/_cowl_flaps_EQ 1
+P acf/_cowl_flaps_EQ 0
 P acf/_cowl_x_ctr 0
 P acf/_crew_1/0 0
 P acf/_crew_1/1 0
@@ -15419,7 +15419,7 @@ P acf/_crew_2/0 0
 P acf/_crew_2/1 0
 P acf/_crew_2/2 0
 P acf/_crew_2/count 3
-P acf/_crit_alt_mtr 914.4
+P acf/_crit_alt_mtr 5.111268
 P acf/_cus_dig_dec/0 0
 P acf/_cus_dig_dec/1 0
 P acf/_cus_dig_dec/10 0
@@ -16310,7 +16310,7 @@ P acf/_elev_def_time 0
 P acf/_elev_tab 0
 P acf/_elev_trim_time 20
 P acf/_elev_with_flap_rat 0
-P acf/_engine_friction_ratio 0.5
+P acf/_engine_friction_ratio 1.4
 P acf/_engine_pwr_rat_from_crit_alt 0
 P acf/_engine_rev_time_sec 1
 P acf/_essential_ties 0
@@ -16432,7 +16432,7 @@ P acf/_esys_amperage/rel_heatIN4 0
 P acf/_esys_amperage/rel_heatIN5 0
 P acf/_esys_amperage/rel_heatIN6 0
 P acf/_esys_amperage/rel_heatIN7 0
-P acf/_esys_amperage/rel_heatPR0 13
+P acf/_esys_amperage/rel_heatPR0 0
 P acf/_esys_amperage/rel_heatPR1 0
 P acf/_esys_amperage/rel_heatPR2 0
 P acf/_esys_amperage/rel_heatPR3 0
@@ -16638,7 +16638,7 @@ P acf/_esys_bus_bit_add/rel_heatIN4 0
 P acf/_esys_bus_bit_add/rel_heatIN5 0
 P acf/_esys_bus_bit_add/rel_heatIN6 0
 P acf/_esys_bus_bit_add/rel_heatIN7 0
-P acf/_esys_bus_bit_add/rel_heatPR0 2
+P acf/_esys_bus_bit_add/rel_heatPR0 0
 P acf/_esys_bus_bit_add/rel_heatPR1 0
 P acf/_esys_bus_bit_add/rel_heatPR2 0
 P acf/_esys_bus_bit_add/rel_heatPR3 0
@@ -16726,7 +16726,7 @@ P acf/_esys_bus_bit_add/rel_wiper2 0
 P acf/_esys_bus_bit_add/rel_wxr_radar 0
 P acf/_esys_bus_bit_add/rel_xpndr 1
 P acf/_esys_bus_bit_add/rel_yaw_damp 0
-P acf/_exhaust_hp_to_lb 0
+P acf/_exhaust_hp_to_lb 0.01
 P acf/_exhaust_rat 0.1
 P acf/_face_jet 0.0009290304
 P acf/_face_rocket 0
@@ -16744,7 +16744,7 @@ P acf/_fadec_tla/0 0
 P acf/_fadec_tla/1 0
 P acf/_fadec_tla/2 0
 P acf/_fadec_tla/count 3
-P acf/_fan_rpm_for_n1_100 40000
+P acf/_fan_rpm_for_n1_100 10000
 P acf/_fbrk_on_td_EQ 0
 P acf/_fbrk_rto_vind 0
 P acf/_fdir_needed_to_engage_servo 1
@@ -16926,7 +16926,7 @@ P acf/_fuel_2/1 0
 P acf/_fuel_2/2 0
 P acf/_fuel_2/count 3
 P acf/_fuel_intro_time_jet 1
-P acf/_fuel_intro_time_prop 20
+P acf/_fuel_intro_time_prop 30
 P acf/_fuel_sel_cmnd_valid_pos_lft/0 0
 P acf/_fuel_sel_cmnd_valid_pos_lft/1 1
 P acf/_fuel_sel_cmnd_valid_pos_lft/2 2
@@ -17105,7 +17105,7 @@ P acf/_hud_panel_top_px 0
 P acf/_hud_region_index 0
 P acf/_hud_tapes_track_vector 0
 P acf/_hyd_PTU_type 0
-P acf/_hyd_brakes 0
+P acf/_hyd_brakes 3
 P acf/_hyd_brakes_abs 1
 P acf/_hyd_ele_pump_0123/0 3
 P acf/_hyd_ele_pump_0123/1 0
@@ -17131,9 +17131,9 @@ P acf/_hyd_engn_pump_0123/count 16
 P acf/_hyd_flaps 0
 P acf/_hyd_flightcons 3
 P acf/_hyd_gear 0
-P acf/_hyd_gear_fail_mode 0
+P acf/_hyd_gear_fail_mode 1
 P acf/_hyd_gear_fail_speed 0
-P acf/_hyd_gear_has_dnlock 0
+P acf/_hyd_gear_has_dnlock 1
 P acf/_hyd_gear_has_off 0
 P acf/_hyd_max_p 1062.5
 P acf/_hyd_max_p_RAT 0
@@ -17142,7 +17142,7 @@ P acf/_hyd_max_p_eng 1
 P acf/_hyd_max_p_rot 850
 P acf/_hyd_nw_steer 3
 P acf/_hyd_park_brake_toe 1
-P acf/_hyd_park_brake_trap 0
+P acf/_hyd_park_brake_trap 2
 P acf/_hyd_prop_brake 0
 P acf/_hyd_prop_pump_0123/0 3
 P acf/_hyd_prop_pump_0123/1 3
@@ -17173,7 +17173,7 @@ P acf/_inlet_compression_efficiency 0.85
 P acf/_inlet_max_KEAS 9999
 P acf/_inlet_max_temp_C 999
 P acf/_integrated_approach_navigation 0
-P acf/_inverted_fuel_oil_EQ 0
+P acf/_inverted_fuel_oil_EQ 1
 P acf/_inverter_for_elec_gyros 1
 P acf/_inverter_for_ind_trq 1
 P acf/_inverter_for_otto 1
@@ -17218,7 +17218,7 @@ P acf/_jett_xyz/count 3
 P acf/_load_alt_presel_on_alt_hit 1
 P acf/_load_presel_on_asi_hit 0
 P acf/_load_presel_on_vvi_hit 0
-P acf/_lock_n1 30
+P acf/_lock_n1 14
 P acf/_lock_n2 0
 P acf/_lock_with_elev_EQ 0
 P acf/_m_empty 5674.897
@@ -17235,9 +17235,9 @@ P acf/_manual_reversion_rat 0.24
 P acf/_manufacturer Sikorsky
 P acf/_mast_bump_cyclic_ptch 24
 P acf/_mast_bump_cyclic_roll 28
-P acf/_max_CHT 500
-P acf/_max_EGT 600
-P acf/_max_ITT 600
+P acf/_max_CHT 720
+P acf/_max_EGT 720
+P acf/_max_ITT 720
 P acf/_max_MP_limit 29.92
 P acf/_max_atc_alt_ft 0
 P acf/_max_bat_amp 60
@@ -17264,14 +17264,14 @@ P acf/_max_inverter 150
 P acf/_max_mach_eff 0.85
 P acf/_max_oilT 100
 P acf/_max_press_diff 0
-P acf/_max_start_ITT 940
+P acf/_max_start_ITT 820
 P acf/_max_stator 100
 P acf/_max_vac 8
 P acf/_max_xmsn_P 90
 P acf/_max_xmsn_T 90
-P acf/_min_N1_turboprop_governor 20
+P acf/_min_N1_turboprop_governor 45
 P acf/_min_N2_jet_governor 0
-P acf/_min_n1 30
+P acf/_min_n1 35
 P acf/_min_n2_EGT 0
 P acf/_min_n2_ITT 0
 P acf/_min_rwy_len 0
@@ -17353,8 +17353,8 @@ P acf/_phase_roll_tvect_in_at_90 0
 P acf/_pitch_cyc_with_v1_kts 0
 P acf/_pitch_cyc_with_v2_deg 0
 P acf/_pitch_cyc_with_v2_kts 0
-P acf/_pitot_probes/0 1
-P acf/_pitot_probes/1 1
+P acf/_pitot_probes/0 0
+P acf/_pitot_probes/1 0
 P acf/_pitot_probes/2 0
 P acf/_pitot_probes/count 3
 P acf/_power_max_limit 1486925.9
@@ -17370,7 +17370,7 @@ P acf/_power_to_omega/i_count 2
 P acf/_power_to_omega/j_count 4
 P acf/_press_leakiness 0.5
 P acf/_prim_is_epr 0
-P acf/_prop_inlet_recovery_v12 0
+P acf/_prop_inlet_recovery_v12 0.05
 P acf/_prop_pitch_deg_per_sec 45
 P acf/_prop_pitch_deg_per_sec_unfeather 45
 P acf/_prop_with_speedbrake_EQ 0
@@ -17405,7 +17405,7 @@ P acf/_radiator_duct_expansion 1
 P acf/_radiator_frontal_area 0
 P acf/_radiator_in_propwash 0
 P acf/_radio_alt_callout_advance 0
-P acf/_red_hi_CHT 500
+P acf/_red_hi_CHT 950
 P acf/_red_hi_EGT 950
 P acf/_red_hi_EPR 0
 P acf/_red_hi_FF 0
@@ -17634,7 +17634,7 @@ P acf/_spoi2_with_flit_sbrk 0
 P acf/_spoi2_with_grnd_pitch 0
 P acf/_spoi2_with_grnd_sbrk 0
 P acf/_spool_time_compressor_jet 0.01
-P acf/_spool_time_compressor_prop 1
+P acf/_spool_time_compressor_prop 1.6
 P acf/_spot1_3d_rgb/0 0
 P acf/_spot1_3d_rgb/1 0
 P acf/_spot1_3d_rgb/2 0
@@ -17695,9 +17695,9 @@ P acf/_starter_engages_igniter_arm 0
 P acf/_starter_engages_igniter_on 0
 P acf/_starter_engages_ignition 0
 P acf/_starter_is_air_driven 1
-P acf/_starter_max_rpm_rat 0.3
+P acf/_starter_max_rpm_rat 0.21
 P acf/_starter_requires_mode_sel 0
-P acf/_starter_torque_rat 0.08
+P acf/_starter_torque_rat 0.032
 P acf/_steerdeg_castor 0
 P acf/_ster_hi_speed_use 40
 P acf/_stickshaker 0
@@ -17954,7 +17954,7 @@ P acf/_thrust_max_limit 0
 P acf/_thrust_rev_dep_time 0.1
 P acf/_tip_mach_des_100 0
 P acf/_tip_mach_des_50 0
-P acf/_tip_weight 0.45359248
+P acf/_tip_weight 0.90718496
 P acf/_tire_s1 0
 P acf/_tire_s2 0.01
 P acf/_tire_t1 0.15
@@ -17985,7 +17985,7 @@ P acf/_vect_min_nace 0
 P acf/_vect_power_aft 1
 P acf/_vect_power_for 1
 P acf/_vect_rate 15
-P acf/_version 1.0.d3 XP12.5
+P acf/_version 1.0.d6 XP12.5
 P acf/_vnav_descend_auto_arm 0
 P acf/_vor_mode_has_dead_reckon 0
 P acf/_vvi_but_adjusts_pitch 0

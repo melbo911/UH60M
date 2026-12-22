@@ -1,3 +1,12 @@
+0.9.15
+fixed bug not hiding default interior when using MarineOne livery
+
+1.0.d5
+removed throttle lever sync >50%
+
+1.0.d4
+fixed ITT dataref mistake
+
 1.0.d3
 modified spool-up settings 
 
