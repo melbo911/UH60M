@@ -41318,10 +41318,8 @@ ANIM_begin
 ANIM_trans 0.471535 -0.073210 2.254683 0.471535 -0.073210 2.254683 0.000000 0.000000 none
 ANIM_rotate 1.000000 0.000000 0.000000 -2.000000 16.000000 -1.000000 13.000000 sim/flightmodel/engine/POINT_pitch_deg[0]
 ANIM_trans -0.471535 0.073210 -2.254683 -0.471535 0.073210 -2.254683 0.000000 0.000000 none
-ATTR_no_cull
 ATTR_manip_command_switch_left_right left_right uh60m/sys/eng_trim_right uh60m/sys/eng_trim_left engine trim
 TRIS 5586 36
-ATTR_cull
 ATTR_manip_command button sim/lights/landing_01_light_tog LDG LT
 TRIS 5622 6
 ATTR_manip_command button uh60m/cdu/com2_select COM2 TX
@@ -42182,11 +42180,9 @@ TRIS 42774 360
 ANIM_end
 ANIM_begin
 ATTR_draw_disable
-ATTR_no_cull
 ATTR_manip_command button uh60m/engn/start_engine0 starter 
 TRIS 43134 36
 ATTR_draw_enable
-ATTR_cull
 ATTR_manip_none
 TRIS 43170 48
 ANIM_trans 0.000000 0.000000 0.000000 0.000000 0.002706 -0.000542 0.000000 1.000000 sim/cockpit2/engine/actuators/igniter_on[0]
@@ -42219,11 +42215,9 @@ TRIS 44346 360
 ANIM_end
 ANIM_begin
 ATTR_draw_disable
-ATTR_no_cull
 ATTR_manip_command button uh60m/engn/start_engine1 starter 
 TRIS 44706 36
 ATTR_draw_enable
-ATTR_cull
 ATTR_manip_none
 TRIS 44742 48
 ANIM_trans 0.000000 0.000000 0.000000 -0.000000 0.002287 -0.000413 0.000000 1.000000 sim/cockpit2/engine/actuators/igniter_on[1]

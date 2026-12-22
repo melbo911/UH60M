@@ -1,5 +1,5 @@
 .version:7
-objects/cockpit.obj:3099359
+objects/cockpit.obj:3099284
 objects/controls.obj:7816015
 objects/interior.obj:4099967
 objects/particles/UH60M_particles.pss:62930
@@ -61,10 +61,10 @@ plugins/UH60M/data/modules/Custom Module/patch.secured:7985
 plugins/UH60M/data/modules/Custom Module/perf.secured:2923
 plugins/UH60M/data/modules/Custom Module/rotors.secured:6555
 plugins/UH60M/data/modules/Custom Module/slingops.secured:9060
-plugins/UH60M/data/modules/Custom Module/sys.secured:41749
+plugins/UH60M/data/modules/Custom Module/sys.secured:41834
 plugins/UH60M/data/modules/Custom Module/vibration.secured:2124
 plugins/UH60M/data/modules/Custom Module/winch.secured:5190
-plugins/UH60M/data/modules/main.secured:102278
+plugins/UH60M/data/modules/main.secured:102399
 plugins/UH60M/data/output/readme.txt:57
 plugins/UH60M/liblinux/libc++.so.1.0:787328
 plugins/UH60M/liblinux/libc++.so.1:787328
